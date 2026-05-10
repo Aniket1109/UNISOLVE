@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>UniSolve | SAU Student Portal</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+<body class="dark-theme">
+    <nav class="nav-bar">
+        <div class="logo">Uni<span>Solve</span></div>
+        <div class="nav-links">
+            <a href="#resources">Library</a>
+            <a href="#mentors">Mentors</a>
+            <a href="#forum">Forum</a>
+            
+        </div>
+    </nav>
+
+    <header class="hero">
+        <h1 class="gradient-text">UniSolve Portal</h1>
+        <p>B.Tech CSE - South Asian University</p>
+        <div class="search-wrapper">
+            <input type="text" id="subjectSearch" placeholder="Search for subjects (e.g. Digital Logic)...">
+        </div>
+    </header>
+
+    <section id="resources" class="content-section">
+        <h2 class="section-title">Resource Library</h2>
+        <!-- Yahan subjects automatic aayenge -->
+        <div class="resource-grid" id="mainGrid"></div>
+    </section>
+
+    <section id="mentors" class="content-section">
+        <h2 class="section-title">Senior Mentors</h2>
+        <div class="mentor-grid" id="mentorArea"></div>
+    </section>
+
+    <section id="forum" class="content-section">
+        <h2 class="section-title">Discussion Forum</h2>
+        <div class="glass-card forum-box">
+            <textarea id="userDoubt" placeholder="Post a doubt for the community..."></textarea>
+            <button class="btn-primary" onclick="addNewPost()">Post Anonymously</button>
+        </div>
+        <div class="posts-feed" id="feedArea"></div>
+    </section>
+
+    <footer class="glass-footer">
+        <p><strong>Developed by:</strong> Aniket Gupta (041), Prateek Yadav (147), Neelesh (130)</p>
+        <p>South Asian University, New Delhi</p>
+    </footer>
+
+    <!-- JS Link - Very Important! -->
+    <script src="script.js"></script>
+</body>
+</html>
